@@ -6,7 +6,7 @@ import { BASE_URL } from '@/types/constants'
 
 const venueTypeToFolderMap: Record<string, string> = {
     'conference': 'conf_count_by_uni',
-    'journal': 'journals_count_by_uni',
+    'journal': 'journal_count_by_uni',
 }
 
 export async function loadPublicationsCountByUniversity(input: PublicationsCountByUniversityInput): Promise<
